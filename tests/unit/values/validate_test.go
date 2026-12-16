@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/values"
+	"github.com/kunalPisolkar24/orbit/internal/values"
 )
 
 func TestValidateValuesAcceptsSatisfiedRules(t *testing.T) {

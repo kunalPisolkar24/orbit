@@ -12,8 +12,8 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/engine"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/engine"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 type Runner interface {

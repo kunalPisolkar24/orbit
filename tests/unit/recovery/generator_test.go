@@ -9,10 +9,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/guard"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/newrelic"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/recovery"
+	"github.com/kunalPisolkar24/orbit/internal/guard"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/newrelic"
+	"github.com/kunalPisolkar24/orbit/internal/recovery"
 )
 
 type fakeLive struct {
@@ -326,6 +326,6 @@ func findRealTerraformRoot(t *testing.T) string {
 		}
 		dir = parent
 	}
-	t.Fatal("repository iac/observability/terraform not found above the test directory")
+	t.Skip("repository iac/observability/terraform not found above the test directory: skipping real-template test in standalone checkout")
 	return ""
 }

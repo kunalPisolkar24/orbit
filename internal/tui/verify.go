@@ -6,7 +6,7 @@ import (
 	"charm.land/lipgloss/v2"
 	"charm.land/lipgloss/v2/table"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/secretsverify"
+	"github.com/kunalPisolkar24/orbit/internal/secretsverify"
 )
 
 func renderVerifyTables(rows []secretsverify.Row, indent string, width int) string {

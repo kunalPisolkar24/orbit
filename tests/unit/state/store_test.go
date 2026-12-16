@@ -16,8 +16,8 @@ import (
 	s3types "github.com/aws/aws-sdk-go-v2/service/s3/types"
 	"github.com/aws/smithy-go"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/state"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/state"
 )
 
 const validState = `{"version":4,"serial":7,"resources":[]}`

@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/newrelic"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/recovery"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/newrelic"
+	"github.com/kunalPisolkar24/orbit/internal/recovery"
 )
 
 func TestGenerateRefusesDuplicateLiveBoardNames(t *testing.T) {

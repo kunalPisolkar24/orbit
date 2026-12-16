@@ -4,8 +4,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/component"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/component"
 )
 
 func TestRepositoryLayerOrderAndStamps(t *testing.T) {

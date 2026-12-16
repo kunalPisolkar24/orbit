@@ -11,8 +11,8 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/sts"
 	"github.com/aws/aws-sdk-go-v2/service/sts/types"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 type fakeSTS struct {

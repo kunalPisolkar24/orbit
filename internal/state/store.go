@@ -16,7 +16,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/aws"
 	"github.com/aws/aws-sdk-go-v2/service/s3"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
 )
 
 const keepSnapshots = 10

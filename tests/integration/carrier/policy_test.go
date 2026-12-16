@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 func repositoryManifest(t *testing.T) *manifest.Manifest {
@@ -25,7 +25,7 @@ func repositoryManifest(t *testing.T) *manifest.Manifest {
 		}
 		parent := filepath.Dir(dir)
 		if parent == dir {
-			t.Fatal("orbit.yaml not found above the test directory")
+			t.Skip("orbit.yaml not found above the test directory: repository tests need a checkout containing orbit.yaml")
 		}
 		dir = parent
 	}

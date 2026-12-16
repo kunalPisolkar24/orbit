@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/outputs"
+	"github.com/kunalPisolkar24/orbit/internal/outputs"
 )
 
 func TestChainStopsAtFirstFound(t *testing.T) {
