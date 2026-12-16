@@ -8,7 +8,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/config"
 	"github.com/aws/aws-sdk-go-v2/credentials"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 type Credentials interface {

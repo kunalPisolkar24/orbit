@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
 )
 
 func TestResolveIdentity(t *testing.T) {

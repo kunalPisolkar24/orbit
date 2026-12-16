@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
 )
 
 func TestResolverReturnsConstantForNonAWS(t *testing.T) {

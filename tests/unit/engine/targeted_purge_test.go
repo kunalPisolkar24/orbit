@@ -5,11 +5,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/engine"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/plan"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/state"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/values"
+	"github.com/kunalPisolkar24/orbit/internal/engine"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/plan"
+	"github.com/kunalPisolkar24/orbit/internal/state"
+	"github.com/kunalPisolkar24/orbit/internal/values"
 )
 
 const twoModuleCatalog = `version: 1

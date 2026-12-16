@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 func TestBasicCredentialsFloci(t *testing.T) {

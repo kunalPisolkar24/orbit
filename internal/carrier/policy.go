@@ -5,8 +5,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 var resourceTokenRE = regexp.MustCompile(`\$\{resources:([a-z_][a-z0-9_]*)\}`)

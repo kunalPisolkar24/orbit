@@ -10,15 +10,15 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/component"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/inject"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/plan"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/secretsverify"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/state"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/values"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/component"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/inject"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/plan"
+	"github.com/kunalPisolkar24/orbit/internal/secretsverify"
+	"github.com/kunalPisolkar24/orbit/internal/state"
+	"github.com/kunalPisolkar24/orbit/internal/values"
 )
 
 type StateEnsurer interface {
