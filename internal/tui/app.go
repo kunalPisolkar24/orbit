@@ -18,11 +18,11 @@ import (
 	"charm.land/huh/v2"
 	"charm.land/lipgloss/v2"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/component"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/engine"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/secretsverify"
+	"github.com/kunalPisolkar24/orbit/internal/component"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/engine"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/secretsverify"
 )
 
 // footerReservedLines estimates how many terminal lines the footer

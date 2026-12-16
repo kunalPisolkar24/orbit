@@ -11,14 +11,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/engine"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/plan"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/secretsverify"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/state"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/values"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/engine"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/plan"
+	"github.com/kunalPisolkar24/orbit/internal/secretsverify"
+	"github.com/kunalPisolkar24/orbit/internal/state"
+	"github.com/kunalPisolkar24/orbit/internal/values"
 )
 
 const catalog = `version: 1

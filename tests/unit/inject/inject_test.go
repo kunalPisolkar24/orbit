@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/inject"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/values"
+	"github.com/kunalPisolkar24/orbit/internal/inject"
+	"github.com/kunalPisolkar24/orbit/internal/values"
 )
 
 func TestRulePrecedenceAndPlaneFilter(t *testing.T) {

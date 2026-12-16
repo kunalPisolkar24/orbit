@@ -12,9 +12,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/guard"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/newrelic"
+	"github.com/kunalPisolkar24/orbit/internal/guard"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/newrelic"
 )
 
 var conditionAliases = map[string]string{

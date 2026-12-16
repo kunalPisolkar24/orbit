@@ -9,7 +9,7 @@ import (
 	"charm.land/lipgloss/v2"
 	"charm.land/lipgloss/v2/table"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/engine"
+	"github.com/kunalPisolkar24/orbit/internal/engine"
 )
 
 func displaySnapshots(snapshots []engine.SnapshotInfo) []engine.SnapshotInfo {

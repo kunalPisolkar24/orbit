@@ -5,8 +5,8 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/secretsmanager"
 	"github.com/aws/aws-sdk-go-v2/service/ssm"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/carrier"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/carrier"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
 )
 
 func config(plane string, backend driver.Backend, env map[string]string) aws.Config {

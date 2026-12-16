@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/driver"
+	"github.com/kunalPisolkar24/orbit/internal/driver"
 )
 
 type call struct {

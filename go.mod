@@ -1,4 +1,4 @@
-module github.com/kunalPisolkar24/detectAI/tools/orbit
+module github.com/kunalPisolkar24/orbit
 
 go 1.27.1
 

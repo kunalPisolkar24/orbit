@@ -10,7 +10,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 var (

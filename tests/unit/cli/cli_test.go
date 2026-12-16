@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/cli"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/engine"
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/cli"
+	"github.com/kunalPisolkar24/orbit/internal/engine"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 const catalog = `version: 1

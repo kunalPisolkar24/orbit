@@ -5,7 +5,7 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/kunalPisolkar24/detectAI/tools/orbit/internal/manifest"
+	"github.com/kunalPisolkar24/orbit/internal/manifest"
 )
 
 var layerRank = map[string]int{"infra": 0, "secrets": 1, "deployment": 2, "observability": 3}
